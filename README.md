@@ -12,14 +12,14 @@
 
 - 🎓 Pursuing Bachelor of Computer Applications (BCA)
 - 💻 Interested in Software Engineering
-- 🌱 Currently learning Java, C++ and Data Structures & Algorithms
+- 🌱 Currently learning C, C++ and Data Structures & Algorithms
 - 🔨 Building projects to improve my development skills
 - 🎯 Goal: Become a Software Engineer
 
 ## 🛠️ Technologies & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,git,github,vscode,metads,googleads,semrush" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,git,github,vscode,meta,adsense,semrush" />
 </p>
 
 ---
