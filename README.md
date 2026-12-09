@@ -38,7 +38,7 @@
     </td>
     <td width="80%">
       <h3>🎓 Completed 10th Grade</h3>
-      <p>Completed my secondary education and continued working towards my academic goals.</p>
+      <p>RNR+2 High School, Hunterganj,Chatra (Jharkhand).</p>
     </td>
   </tr>
 
@@ -49,7 +49,7 @@
     </td>
     <td>
       <h3>📚 Completed 12th Grade</h3>
-      <p>Completed my senior secondary education and prepared for the next academic chapter.</p>
+      <p>Rana Pratap Sarvodaya Vidyalaya, New Rajinder Nagar (New Delhi).</p>
     </td>
   </tr>
 
