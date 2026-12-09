@@ -19,7 +19,7 @@
 ## 🛠️ Technologies & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,cpp,html,css,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,git,github,vscode,metads,googleads,semrush" />
 </p>
 
 ---
